@@ -55,6 +55,10 @@ sentry/
 # Keep locally or re-download with GEOquery / NCBI GEO in R.
 raw_data/
 
+# --- Heavy intermediates & models (regenerate with the R pipelines; not for GitHub) ---
+outputs/**/*.rds
+outputs/mofa/*.hdf5
+
 # --- Python (if you add scripts later) --------------------------------------
 .venv/
 __pycache__/
