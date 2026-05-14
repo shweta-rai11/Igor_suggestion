@@ -1,0 +1,60 @@
+# =============================================================================
+# Igor_suggestion — what Git should NOT commit
+#
+# Git only consults .gitignore for paths that are not yet tracked. If something
+# was committed by mistake, remove it from the index (keeps the file on disk):
+#   git rm -r --cached <path>
+# =============================================================================
+
+# --- R: session, workspace, and local state -----------------------------------
+.Rhistory
+.Rapp.history
+.RData
+.Ruserdata
+.Rproj.user/
+*.Rproj
+
+# renv / packrat (if you add reproducible envs later)
+renv/library/
+renv/python/
+renv/staging/
+packrat/lib*/
+
+# --- OS ---------------------------------------------------------------------
+.DS_Store
+Thumbs.db
+
+# --- Secrets & local config (never push credentials) ------------------------
+.env
+.env.*
+!.env.example
+Renviron
+.Renviron
+*.pem
+
+# --- Cursor / VS Code embedded data (Chromium/Electron caches in workspace) --
+# These are not project source; they appeared because the repo root matched an
+# editor data folder. They should never be versioned.
+User/
+Local Storage/
+CachedData/
+Code Cache/
+Crashpad/
+GPUCache/
+DawnGraphiteCache/
+DawnWebGPUCache/
+DIPS
+DIPS-wal
+code.lock
+
+# --- App / telemetry / logs under the repo ----------------------------------
+logs/
+sentry/
+
+# --- Optional: large GEO matrices (uncomment if you stop tracking raw_data/) --
+# raw_data/
+
+# --- Python (if you add scripts later) --------------------------------------
+.venv/
+__pycache__/
+*.py[cod]
