@@ -51,8 +51,9 @@ code.lock
 logs/
 sentry/
 
-# --- Optional: large GEO matrices (uncomment if you stop tracking raw_data/) --
-# raw_data/
+# --- GEO / large downloads (do not commit; GitHub hard limit 100 MB per file) ---
+# Keep locally or re-download with GEOquery / NCBI GEO in R.
+raw_data/
 
 # --- Python (if you add scripts later) --------------------------------------
 .venv/
